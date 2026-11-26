@@ -9,7 +9,7 @@ rensar gamla backuper. Målet är att visa en skriptkedja: **Terraform → Power
 - **Terraform** (local-provider): skapar källmapp med testfiler, backup-mapp och `config.json`.
 - **PowerShell 7**: läser `config.json`, kopierar filer, verifierar med filhash, loggar och rensar.
 - **Git/GitHub**: versionshantering.
-- **WSL2/Windows**: jag körde i Windows
+- **WSL2/Windows**: Windows
 
 ## Installation och körning
 ```powershell
